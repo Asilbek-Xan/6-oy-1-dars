@@ -1,0 +1,268 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.cards {
+  display: flex;
+
+  height: 500px;
+}
+
+
+.card1 {
+  background-color: #e28625;
+  width: 307px;
+  position: relative;
+}
+.card2 {
+  background-color: #006971;
+  width: 307px;
+  position: relative;
+}
+.card3 {
+  background-color: #004140;
+  width: 307px;
+  position: relative;
+}
+.button1 {
+  font-family: "Lexend Deca";
+  background-color: #ffffff;
+  color: #e28625;
+  width: 146px;
+  height: 48px;
+  border-radius: 25px;
+  font-size: 15px;
+  line-height: 25px;
+  position: absolute;
+  left: 48px;
+  bottom: 48px;
+}
+.button2 {
+  font-family: "Lexend Deca";
+  background-color: #ffffff;
+  color: #006971;
+  width: 146px;
+  height: 48px;
+  border-radius: 25px;
+  font-size: 15px;
+  line-height: 25px;
+  position: absolute;
+  left: 48px;
+  bottom: 48px;
+}
+.button3 {
+  font-family: "Lexend Deca";
+  background-color: #ffffff;
+  color: #004140;
+  width: 146px;
+  height: 48px;
+  border-radius: 25px;
+  font-size: 15px;
+  line-height: 25px;
+  position: absolute;
+  left: 48px;
+  bottom: 48px;
+}
+.title {
+  font-family: "Big Shoulders";
+  height: 48px;
+  color: #f2f2f2;
+  font-size: 40px;
+
+  padding-left: 48px;
+}
+.description {
+  font-family: "Lexend Deca";
+  color: #ffffff;
+  opacity: 70%;
+  padding-left: 47.5px;
+  width: 212px;
+  height: 125px;
+  line-height: 25px;
+}
+
+
+.img {
+  padding-left: 48px;
+  padding-top: 48px;
+}
+
+@media (max-width: 900px) {
+  .card1 {
+    background-color: #e28625;
+    width: 280px;
+    position: relative;
+  }
+
+
+  .card2 {
+    background-color: #006971;
+    width: 280px;
+    position: relative;
+  }
+
+
+  .card3 {
+    background-color: #004140;
+    width: 280px;
+    position: relative;
+  }
+}
+
+
+@media (max-width: 830px) {
+  .card1 {
+    background-color: #e28625;
+    width: 250px;
+    position: relative;
+  }
+
+
+  .card2 {
+    background-color: #006971;
+    width: 250px;
+    position: relative;
+  }
+
+
+  .card3 {
+    background-color: #004140;
+    width: 250px;
+    position: relative;
+  }
+
+
+  .description {
+    width: 180px;
+    height: 125px;
+  }
+}
+
+
+@media (max-width: 750px) {
+  .card1 {
+    width: 200px;
+  }
+
+
+  .card2 {
+    width: 200px;
+  }
+
+
+  .card3 {
+    width: 200px;
+  }
+
+
+  .button1 {
+    width: 130px;
+    height: 40px;
+    position: absolute;
+    left: 30px;
+  }
+
+
+  .button2 {
+    width: 130px;
+    height: 40px;
+    position: absolute;
+    left: 30px;
+  }
+
+
+  .button3 {
+    width: 130px;
+    height: 40px;
+    position: absolute;
+    left: 30px;
+  }
+
+
+  .title {
+    padding-left: 30px;
+  }
+
+
+  .description {
+    padding-left: 30px;
+    width: 150px;
+    height: 125px;
+  }
+
+
+  .img {
+    padding-left: 30px;
+    padding-top: 48px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 1500px;
+  }
+
+
+  .card1 {
+    width: 307px;
+    height: 500px;
+  }
+  .card2 {
+    width: 307px;
+    height: 500px;
+  }
+
+
+  .card3 {
+    width: 307px;
+    height: 500px;
+  }
+
+
+  .button1 {
+    width: 146px;
+    height: 48px;
+    left: 48px;
+    bottom: 48px;
+  }
+
+
+  .button2 {
+    width: 146px;
+    height: 48px;
+    left: 48px;
+    bottom: 48px;
+  }
+  .button3 {
+    width: 146px;
+    height: 48px;
+    left: 48px;
+    bottom: 48px;
+  }
+  .title {
+    padding-left: 48px;
+  }
+  .description {
+    padding-left: 47.5px;
+    width: 212px;
+    height: 125px;
+  }
+  .img {
+    padding-left: 48px;
+    padding-top: 48px;
+  }
+}
